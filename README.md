@@ -57,7 +57,7 @@ can be used instead of the `net.ibbaa.phonelog.JavaSystemLogger` which delegates
 Everything in the package `net.ibbaa.phonelog` is pure Java code and can be used in Java environments without any additional dependency. The package `net.ibbaa.phonelog.android` contains classes that rely on Android to work. It requires at least Android 5 (API level 21) and should work with all subsequent versions of Android. Besides the core Android library (which is always available) the document file api is used. The dependency 
 
 ```
-implementation "androidx.documentfile:documentfile:1.0.1"
+implementation "androidx.documentfile:documentfile:1.1.0"
 ```
 is required for that. It usually comes with other libraries of the Jetpack library transitively and should be available in most apps anyway. <i>phonelog</i> does not ship any libraries transitively and is compiled against repackaged Android libraries to remain compatible to pure Java.
 
